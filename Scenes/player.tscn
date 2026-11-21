@@ -1,0 +1,37 @@
+[gd_scene format=3 uid="uid://b4gtok2eidb0a"]
+
+[ext_resource type="Script" uid="uid://cobrpsttl1anv" path="res://Scripts/player.gd" id="1_v0iea"]
+
+[sub_resource type="CapsuleMesh" id="CapsuleMesh_nl1qf"]
+
+[sub_resource type="CapsuleShape3D" id="CapsuleShape3D_ktyxl"]
+
+[sub_resource type="SphereShape3D" id="SphereShape3D_nl1qf"]
+radius = 1.0511634
+
+[sub_resource type="CapsuleShape3D" id="CapsuleShape3D_y1q5r"]
+
+[node name="Player" type="CharacterBody3D" unique_id=1781599941]
+script = ExtResource("1_v0iea")
+
+[node name="Visuals" type="Node3D" parent="." unique_id=44826597]
+
+[node name="MeshInstance3D" type="MeshInstance3D" parent="Visuals" unique_id=1338676075]
+mesh = SubResource("CapsuleMesh_nl1qf")
+
+[node name="CollisionShape3D" type="CollisionShape3D" parent="." unique_id=1204904865]
+shape = SubResource("CapsuleShape3D_ktyxl")
+
+[node name="Area3D" type="Area3D" parent="." unique_id=258185331]
+
+[node name="CollisionShape3D" type="CollisionShape3D" parent="Area3D" unique_id=865298040]
+shape = SubResource("SphereShape3D_nl1qf")
+
+[node name="Area3D2" type="Area3D" parent="." unique_id=143998425]
+
+[node name="CollisionShape3D" type="CollisionShape3D" parent="Area3D2" unique_id=1982593733]
+shape = SubResource("CapsuleShape3D_y1q5r")
+
+[connection signal="body_entered" from="Area3D" to="." method="_on_area_3d_body_entered"]
+[connection signal="body_exited" from="Area3D" to="." method="_on_area_3d_body_exited"]
+[connection signal="body_entered" from="Area3D2" to="." method="_on_area_3d_2_body_entered"]
