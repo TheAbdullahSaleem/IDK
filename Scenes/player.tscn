@@ -7,12 +7,16 @@
 [sub_resource type="CapsuleShape3D" id="CapsuleShape3D_ktyxl"]
 
 [sub_resource type="SphereShape3D" id="SphereShape3D_nl1qf"]
-radius = 1.0511634
+radius = 2.2068114
 
 [sub_resource type="CapsuleShape3D" id="CapsuleShape3D_y1q5r"]
 
 [node name="Player" type="CharacterBody3D" unique_id=1781599941]
 script = ExtResource("1_v0iea")
+
+[node name="Camera3D" type="Camera3D" parent="." unique_id=18063034]
+transform = Transform3D(0.08473555, 0.108844854, -0.99044067, 0, 0.9940157, 0.10923773, 0.9964035, -0.009256319, 0.08422846, -2.0171244, 1.2422895, 0.18128681)
+current = true
 
 [node name="Visuals" type="Node3D" parent="." unique_id=44826597]
 

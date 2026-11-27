@@ -1,4 +1,5 @@
 extends CharacterBody3D
+@onready var player: CharacterBody3D = $"."
 
 const SPEED = 5.0
 const JUMP_VELOCITY = 4.5
@@ -28,14 +29,15 @@ func _physics_process(delta: float) -> void:
 
 
 func _on_area_3d_body_entered(body: Node3D) -> void:
-	if body.name != "floor" and body not in bodies_in_area:
+	if (body.name != "floor" and body != player) and body not in bodies_in_area:
 		bodies_in_area.append(body)
 		
 
 func _on_area_3d_body_exited(body: Node3D) -> void:
-	bodies_in_area.erase(body)
+	if body in bodies_in_area:
+		bodies_in_area.erase(body)
 
 
 func _on_area_3d_2_body_entered(body: Node3D) -> void:
-	if body.name != "floor":
+	if body.name != "floor" and body != player:
 		body.queue_free()
