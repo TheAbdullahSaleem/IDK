@@ -5,10 +5,10 @@
 [sub_resource type="BoxShape3D" id="BoxShape3D_kf11u"]
 size = Vector3(0.85046387, 1.2598267, 0.96240234)
 
-[node name="Obstacles" type="StaticBody3D" unique_id=631030094]
+[node name="building-a" type="StaticBody3D" unique_id=631030094]
+
+[node name="building-a" parent="." unique_id=1319189608 instance=ExtResource("1_c56vb")]
 
 [node name="CollisionShape3D" type="CollisionShape3D" parent="." unique_id=43159730]
 transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -6.1035156e-05, 0.66122437, 0.018798828)
 shape = SubResource("BoxShape3D_kf11u")
-
-[node name="building-a2" parent="." unique_id=1319189608 instance=ExtResource("1_c56vb")]

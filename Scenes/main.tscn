@@ -1,7 +1,7 @@
 [gd_scene format=3 uid="uid://cgobcpiqre2jd"]
 
 [ext_resource type="PackedScene" uid="uid://b4gtok2eidb0a" path="res://Scenes/player.tscn" id="1_bo1nx"]
-[ext_resource type="PackedScene" uid="uid://d1i8o1l4mi8wb" path="res://Scenes/obstacles.tscn" id="2_8gbba"]
+[ext_resource type="PackedScene" uid="uid://d1i8o1l4mi8wb" path="res://Scenes/obstacles/building-a.tscn" id="2_8gbba"]
 
 [sub_resource type="ProceduralSkyMaterial" id="ProceduralSkyMaterial_jjvhh"]
 sky_horizon_color = Color(0.66224277, 0.6717428, 0.6867428, 1)
@@ -26,12 +26,12 @@ shadow_enabled = true
 [node name="Player" parent="." unique_id=1781599941 instance=ExtResource("1_bo1nx")]
 transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -1.5336905, 0, 0)
 
-[node name="Obstacles" parent="." unique_id=631030094 instance=ExtResource("2_8gbba")]
-transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 1.540764, -0.98336667, 0)
-
 [node name="Camera3D" type="Camera3D" parent="." unique_id=1278422327]
 transform = Transform3D(0.08473555, 0.108844854, -0.99044067, 0, 0.9940157, 0.10923773, 0.9964035, -0.009256319, 0.08422846, -3.5414429, 1.2422895, 0.18128681)
 
 [node name="CSGBox3D" type="CSGBox3D" parent="." unique_id=1621952376]
 transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, -1.0541544, 0)
 size = Vector3(100, 0.1, 100)
+
+[node name="building-a" parent="." unique_id=631030094 instance=ExtResource("2_8gbba")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 1.3322395, -1.0012779, 0)
