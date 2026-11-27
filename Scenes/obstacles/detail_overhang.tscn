@@ -1,0 +1,14 @@
+[gd_scene format=3 uid="uid://calbgd55lblvd"]
+
+[ext_resource type="PackedScene" uid="uid://ch8rnw28qddnw" path="res://Assets/GLB format - Copy/detail-overhang.glb" id="1_udxai"]
+
+[sub_resource type="BoxShape3D" id="BoxShape3D_y1q5r"]
+size = Vector3(0.5546875, 0.4807129, 0.3511963)
+
+[node name="detail-overhang" type="StaticBody3D" unique_id=1756881088]
+
+[node name="detail-overhang" parent="." unique_id=28339008 instance=ExtResource("1_udxai")]
+
+[node name="CollisionShape3D" type="CollisionShape3D" parent="." unique_id=690785557]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0.2310791, 0.15704346)
+shape = SubResource("BoxShape3D_y1q5r")

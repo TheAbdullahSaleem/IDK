@@ -1,0 +1,14 @@
+[gd_scene format=3 uid="uid://bb3u7jue4jhb4"]
+
+[ext_resource type="PackedScene" uid="uid://oxggf5uvrwdi" path="res://Assets/GLB format - Copy/building-l.glb" id="1_jdej8"]
+
+[sub_resource type="BoxShape3D" id="BoxShape3D_y1q5r"]
+size = Vector3(1.1835327, 2.0825195, 1.3312988)
+
+[node name="building-l" type="StaticBody3D" unique_id=1224691767]
+
+[node name="building-l" parent="." unique_id=2060045961 instance=ExtResource("1_jdej8")]
+
+[node name="CollisionShape3D" type="CollisionShape3D" parent="." unique_id=1795343970]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0.05557251, 1.0505371, -0.00012207031)
+shape = SubResource("BoxShape3D_y1q5r")

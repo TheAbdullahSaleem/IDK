@@ -1,0 +1,14 @@
+[gd_scene format=3 uid="uid://0gfteukjk0qy"]
+
+[ext_resource type="PackedScene" uid="uid://bsv1vce2p2ihj" path="res://Assets/GLB format - Copy/detail-awning.glb" id="1_siwuk"]
+
+[sub_resource type="BoxShape3D" id="BoxShape3D_y1q5r"]
+size = Vector3(1, 0.50927734, 0.24060059)
+
+[node name="detail-awning" type="StaticBody3D" unique_id=1423904477]
+
+[node name="detail-awning" parent="." unique_id=861146713 instance=ExtResource("1_siwuk")]
+
+[node name="CollisionShape3D" type="CollisionShape3D" parent="." unique_id=94588870]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0.24536133, 0.13848877)
+shape = SubResource("BoxShape3D_y1q5r")

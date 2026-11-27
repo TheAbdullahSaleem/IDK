@@ -1,0 +1,14 @@
+[gd_scene format=3 uid="uid://bwgkyobuwl8ck"]
+
+[ext_resource type="PackedScene" uid="uid://d3ofkklytyo2j" path="res://Assets/GLB format - Copy/detail-parasol-a.glb" id="1_8elj7"]
+
+[sub_resource type="BoxShape3D" id="BoxShape3D_y1q5r"]
+size = Vector3(0.3696289, 0.52783203, 1)
+
+[node name="detail-parasol-a" type="StaticBody3D" unique_id=1773321445]
+
+[node name="detail-parasol-a" parent="." unique_id=1545468226 instance=ExtResource("1_8elj7")]
+
+[node name="CollisionShape3D" type="CollisionShape3D" parent="." unique_id=1179252302]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -0.036865234, 0.23608398, 0)
+shape = SubResource("BoxShape3D_y1q5r")

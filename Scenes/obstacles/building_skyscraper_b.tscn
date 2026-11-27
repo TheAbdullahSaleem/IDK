@@ -1,0 +1,14 @@
+[gd_scene format=3 uid="uid://cgooc7lfpxw58"]
+
+[ext_resource type="PackedScene" uid="uid://dl1nma6ovnyjr" path="res://Assets/GLB format - Copy/building-skyscraper-b.glb" id="1_j5i5m"]
+
+[sub_resource type="BoxShape3D" id="BoxShape3D_y1q5r"]
+size = Vector3(1.2390137, 4.493164, 1.2388916)
+
+[node name="building-skyscraper-b" type="StaticBody3D" unique_id=850475699]
+
+[node name="building-skyscraper-b" parent="." unique_id=1066018288 instance=ExtResource("1_j5i5m")]
+
+[node name="CollisionShape3D" type="CollisionShape3D" parent="." unique_id=1746944758]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -0.0040283203, 2.237793, 0.009094238)
+shape = SubResource("BoxShape3D_y1q5r")
