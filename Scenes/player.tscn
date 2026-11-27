@@ -2,7 +2,7 @@
 
 [ext_resource type="Script" uid="uid://cobrpsttl1anv" path="res://Scripts/player.gd" id="1_v0iea"]
 
-[sub_resource type="CapsuleMesh" id="CapsuleMesh_nl1qf"]
+[sub_resource type="SphereMesh" id="SphereMesh_bo1nx"]
 
 [sub_resource type="CapsuleShape3D" id="CapsuleShape3D_ktyxl"]
 
@@ -15,13 +15,13 @@ radius = 2.2068114
 script = ExtResource("1_v0iea")
 
 [node name="Camera3D" type="Camera3D" parent="." unique_id=18063034]
-transform = Transform3D(0.08473555, 0.108844854, -0.99044067, 0, 0.9940157, 0.10923773, 0.9964035, -0.009256319, 0.08422846, -2.0171244, 1.2422895, 0.18128681)
+transform = Transform3D(0.06986107, 0.6522718, -0.75475895, -0.047953565, 0.7579288, 0.65057254, 0.99640363, -0.0092563145, 0.08422846, -2.7720356, 2.061537, 0.18128681)
 current = true
 
 [node name="Visuals" type="Node3D" parent="." unique_id=44826597]
 
 [node name="MeshInstance3D" type="MeshInstance3D" parent="Visuals" unique_id=1338676075]
-mesh = SubResource("CapsuleMesh_nl1qf")
+mesh = SubResource("SphereMesh_bo1nx")
 
 [node name="CollisionShape3D" type="CollisionShape3D" parent="." unique_id=1204904865]
 shape = SubResource("CapsuleShape3D_ktyxl")

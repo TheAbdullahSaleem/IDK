@@ -27,7 +27,11 @@ shadow_enabled = true
 transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -1.5336905, 0, 0)
 
 [node name="Obstacles" parent="." unique_id=631030094 instance=ExtResource("2_8gbba")]
-transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 1.540764, 0, 0)
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 1.540764, -0.98336667, 0)
 
 [node name="Camera3D" type="Camera3D" parent="." unique_id=1278422327]
 transform = Transform3D(0.08473555, 0.108844854, -0.99044067, 0, 0.9940157, 0.10923773, 0.9964035, -0.009256319, 0.08422846, -3.5414429, 1.2422895, 0.18128681)
+
+[node name="CSGBox3D" type="CSGBox3D" parent="." unique_id=1621952376]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, -1.0541544, 0)
+size = Vector3(100, 0.1, 100)
